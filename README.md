@@ -19,3 +19,5 @@ The pipeline prepares the data for analysis. The dashboard opens in your browser
 ## Further analysis
 
 The [Monte Carlo simulation](scripts/monte_carlo_nav.py) explores hypothetical price paths. The [portfolio analysis](scripts/markowitz_efficient_frontier.py) examines the trade-off between modeled return and risk. The [weekly report generator](scripts/email_report_generator.py) presents results in HTML. These are educational analyses.
+
+![Fund NAV over time](charts/nav_trend.png)
