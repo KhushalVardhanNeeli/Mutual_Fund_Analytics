@@ -35,7 +35,7 @@ def run_step(label, script):
 
 def main():
     print("=" * 70)
-    print("  BLUESTOCK MUTUAL FUND ANALYTICS — ETL PIPELINE")
+    print("  Mutual Fund Analytics — ETL Pipeline")
     print("=" * 70)
     print(f"  Project root: {PROJECT_ROOT}")
 
