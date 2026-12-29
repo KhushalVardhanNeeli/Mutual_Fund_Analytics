@@ -1,4 +1,4 @@
-# Indian Mutual Fund Analytics
+# Mutual Fund Analytics
 
 How much risk did each fund take for its return? The [fund scorecard](reports/fund_scorecard.csv) puts the measures side by side. The chart shows how the value of one unit changed over time.
 
